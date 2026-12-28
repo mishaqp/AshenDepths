@@ -1,0 +1,6 @@
+# The local game and its data belong outside this repository.
+*
+!/.gitignore
+!/README.md
+!/check_project.gd
+!/smoke.gd
