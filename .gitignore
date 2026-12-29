@@ -1,6 +1,22 @@
-# The local game and its data belong outside this repository.
+# Allow only the project sources. Keep local worlds, exports and workshop files private.
 *
 !/.gitignore
 !/README.md
 !/check_project.gd
 !/smoke.gd
+!/server.js
+!/arena.js
+!/godot/
+!/godot/project.godot
+!/godot/ashen/
+!/godot/ashen/*.gd
+!/godot/ashen/*.tscn
+!/godot/ashen/banner.txt
+!/tests/
+!/tests/*.gd
+!/tests/*.js
+!/web/
+!/web/index.html
+!/web/style.css
+!/web/app.js
+!/web/gate.svg

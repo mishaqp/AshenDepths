@@ -13,7 +13,9 @@ func _test():
     var paths=checks.text
     var count=0
     var scenes=0
+    var expected_scenes=0
     for name in paths:
+        if name.ends_with(".tscn"):expected_scenes+=1
         var item=load("res://"+name)
         if item:count+=1
         else:print("INVALID ",name)
@@ -38,4 +40,4 @@ func _test():
     for file in checks.binary:
         if load(file):binaries+=1
     print("BINARY ",binaries," / ",checks.binary.size())
-    quit(0 if ok==items.size() and count==paths.size() and binaries==checks.binary.size() and scenes==24 else 1)
+    quit(0 if ok==items.size() and count==paths.size() and binaries==checks.binary.size() and expected_scenes>0 and scenes==expected_scenes else 1)

@@ -1,0 +1,53 @@
+<svg viewBox="0 0 800 440" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+ <radialGradient id="sky" cx="50%" cy="35%" r="62%"><stop stop-color="#f6bc75"/><stop offset=".34" stop-color="#b46541"/><stop offset=".76" stop-color="#364451"/><stop offset="1" stop-color="#122333"/></radialGradient>
+ <linearGradient id="blade"><stop stop-color="#192634"/><stop offset=".64" stop-color="#4f5c69"/><stop offset="1" stop-color="#ca8457"/></linearGradient>
+ <linearGradient id="fog" x2="0" y2="1"><stop stop-color="#0b141e" stop-opacity="0"/><stop offset="1" stop-color="#0b141e"/></linearGradient>
+ <filter id="dust"><feTurbulence baseFrequency=".48" numOctaves="3" stitchTiles="stitch"/></filter>
+ <filter id="light"><feGaussianBlur stdDeviation="7"/></filter>
+ <path id="ray" d="M398 21L400 0L402 21L400 14Z" fill="#ffde9b"/>
+ <g id="wall">
+  <path fill="#6c4a41" opacity=".8" d="M0 267L94 173L114 178L140 107L168 202L197 147L208 153L233 130L229 169L245 206L269 179L279 186L316 163L341 332H0Z"/>
+  <path fill="#273444" d="M0 0H107L94 29L115 58L93 62L84 244L126 209L134 145L151 127L158 102L172 94L158 123L162 154L172 178L174 208L187 200L210 229L211 93L203 81L210 71L232 60L244 81L237 89L247 292L320 350L0 375Z"/>
+  <path d="M0 358V0H66L52 28Q110 33 130 106L111 89Q90 57 59 63L56 116L76 125L72 148L58 159L63 250L96 210L109 223L86 251L127 259L147 296L210 298L249 321V420H0Z" fill="#101d2a"/>
+  <path fill="#c17d54" d="M231 90L237 89L247 292L236 222ZM115 58L93 62L84 244L82 57ZM151 127L158 102L172 94L161 104Z"/>
+  <path fill="#172533" d="M255 248L259 113L263 110L270 75L276 145L282 160L284 260Z"/>
+  <path fill="#151d2b" d="M0 363L152 327L183 335L247 271L314 283L353 440H0Z"/>
+  <g fill="#ffc16b"><circle cx="158" cy="199" r="2"/><circle cx="113" cy="305" r="3"/><circle cx="189" cy="282" r="1.5"/><path d="M240 300l7 -13l-3 15ZM76 275l9 -12l-6 14ZM203 120l3 -9l2 11Z"/></g>
+ </g>
+ <g id="helm">
+  <path fill="#0b1521" d="M400 135L359 146L318 162L264 272L159 375L138 440H400Z"/>
+  <path fill="url(#blade)" d="M378 154L342 127L319 76L318 43L290 98L298 155L337 201L354 219Z"/>
+  <path fill="#142335" d="M318 43L303 100L313 149L350 181L335 200L298 155L289 97Z"/>
+  <path fill="#ffb56f" d="M318 43L323 79L344 124L379 151L340 128L316 79Z"/>
+  <path fill="#0a111c" d="M400 121L359 145L348 189L357 241L400 279Z"/>
+  <path fill="#46525e" d="M400 119L365 135L345 175L363 160L371 145Z"/>
+  <path fill="url(#blade)" d="M400 99L383 130L365 162L391 194L400 225Z"/>
+  <path fill="#232e3c" d="M400 126L383 153L400 198Z"/>
+  <path fill="#efb066" d="M400 99L399 148L395 135Z"/>
+  <path fill="#31404f" d="M341 171L362 184L355 207L390 238L394 261L351 226Z"/>
+  <path fill="#9d7056" d="M343 177L354 209L388 237L357 205Z"/>
+  <path fill="#ff430e" filter="url(#light)" d="M352 176L391 191L397 212L374 208Z"/>
+  <path fill="#ffbe57" d="M354 180L387 193L392 205L371 198Z"/>
+  <path fill="#fff3ba" d="M359 183L384 194L387 199L373 196Z"/>
+  <path fill="#ff7740" d="M377 211L382 215L389 230L382 222Z"/>
+  <path fill="#17212c" d="M400 297L360 269L337 218L294 187L224 220L201 265L165 292L195 346L302 369L354 432L400 440Z"/>
+  <path fill="url(#blade)" d="M363 269L293 194L219 226L192 284L279 241Z"/>
+  <path fill="#f3a965" d="M363 269L292 197L226 225L293 190Z"/>
+  <path fill="#293747" d="M201 298L280 251L350 277L284 270L232 313L271 347Z"/>
+  <path fill="#59616b" d="M371 327L332 302L290 301L251 325L302 286L345 302Z"/>
+  <path fill="#8f634e" d="M213 293L278 245L301 255L280 253Z"/>
+  <path fill="#303f4c" d="M400 297L357 259L330 243L349 283L400 351Z"/>
+  <path fill="#ffa258" d="M400 318L378 336L400 378L385 337Z"/>
+  <path fill="#ff9741" d="M252 218L268 219L273 240L288 242L276 245L266 225L255 224L248 233Z"/>
+ </g>
+</defs>
+<path fill="url(#sky)" d="M0 0H800V440H0Z"/>
+<circle cx="400" cy="169" r="127" fill="#ffcd84"/>
+<g fill="none" stroke="#fdd096"><circle cx="400" cy="169" r="142"/><circle cx="400" cy="169" r="148" opacity=".55" stroke-dasharray="1 9" stroke-width="5"/><path d="M224 169H576M400 0V264M292 60L507 275M508 60L292 275" opacity=".65"/></g>
+<use xlink:href="#ray"/><use xlink:href="#wall"/><use xlink:href="#wall" transform="translate(800)scale(-1 1)"/>
+<use xlink:href="#helm"/><use xlink:href="#helm" transform="translate(800)scale(-1 1)"/>
+<path fill="#ffb357" d="M399 318L421 336L399 378L379 336Z" opacity=".8" filter="url(#light)"/><path fill="#ffe698" d="M400 326L408 338L400 355L392 338Z"/>
+<path filter="url(#dust)" opacity=".12" d="M0 0H800V440H0Z"/>
+<path fill="url(#fog)" d="M0 291H800V440H0Z"/>
+</svg>
